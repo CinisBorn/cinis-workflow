@@ -2,7 +2,7 @@
 
 A collection of scripts for automating my projects workflow.
 
-The scripts automate checks and publishing processes. Currently, only the checks are implemented.
+The scripts automate checks and publishing processes.
 
 # Note
 
