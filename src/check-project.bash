@@ -9,7 +9,7 @@ case "$1" in
     ;;
     *)
         check.bash
-        publish.bash
+        publish-check.bash
         echo "Running all tests and checks..."
     ;;
 esac
